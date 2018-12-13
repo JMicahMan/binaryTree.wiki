@@ -30,7 +30,21 @@
 
 | 
 |:-----------
-| 
+| TreeNode
++ TreeNode(int)
++ ~TreeNode
++ hasLeft(): bool
++ hasRight(): bool
++ getData(): int
++ getLeft(): TreeNode*
++ getRight(): TreeNode*
++ setData(int): void
++ setLeft(TreeNode*): void
++ setRight(TreeNode*): void
++ draw(aie::Renderer2D*, int, int,aie::Font*, bool)
+- m_value: int
+- m_left: TreeNode*
+- m_right: TreeNode*
 | 
 
 |
