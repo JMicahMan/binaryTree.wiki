@@ -60,28 +60,28 @@
                 	- Post-Condition: is either true or false
                 	- Visibility: Public
 
-           - **Operations**:
+                - **Operations**:
             	- Prototype: insert(int a_nValue): void
                 	- Description: Inserts new node into the binary tree
                 	- Pre-Condition: N/A
                 	- Post-Condition: There will be a new node in the binary tree
                 	- Visibility: Public 
                     
-          - **Operations**:
+                - **Operations**:
             	- Prototype: remove(int a_nValue): void
                 	- Description: Removes an existing node in the binary tree
                 	- Pre-Condition: The node the user wishes to remove must exist in the binary tree
                 	- Post-Condition: The node the user wishes to remove will no longer be in the binary tree
                 	- Visibility: Public 
 
-          - **Operations**:
+                - **Operations**:
             	- Prototype: find (int a_nValue): TreeNode
                 	- Description: finds the selected node in the binary tree
                 	- Pre-Condition: The node must exist in the binary tree
                 	- Post-Condition: the selected node will be highlighted on the binary tree's graphic
                 	- Visibility: Public 
 					
-           - **Operations**:
+                - **Operations**:
             	- Prototype: draw(aie::Renderer2D* renderer,aie:: Font* g_systemFont, TreeNode* selected = nullptr):void
                 	- Description: Draws the graphics
                 	- Pre-Condition: a command to either insert or remove nodes must be made
