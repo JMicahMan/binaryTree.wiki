@@ -29,6 +29,8 @@
 1. _System Architecture_
 
 **TreeNode**
+
+
 	+TreeNode(int)
 	+~TreeNode
 	+hasLeft:bool
@@ -47,7 +49,10 @@
 
 
 
+
 **BinaryTree**
+
+
 	+BinaryTree()
 	+~BinaryTree()
 	+isEmpty()const:bool
@@ -62,7 +67,10 @@
 
 
 
+
 **binaryApp**
+
+
 	+startup()overide:bool
 	+shutdow()overide:void
 	+update(float)overide:void
